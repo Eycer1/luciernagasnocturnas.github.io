@@ -177,7 +177,7 @@ npx wrangler dev --var ENTORNO:local   # vista previa local en http://localhost:
 ## 🌐 Redes Sociales y Contacto
 
 - **Instagram**: [@orgluciernagas.ve](https://www.instagram.com/orgluciernagas.ve/)
-- **WhatsApp**: [+58 416-2000247](https://wa.me/584162000247)
+- **WhatsApp**: [+58 416-4042960](https://wa.me/584164042960)
 - **Email**: luciernagasnocturnas.ve@gmail.com
 
 ---
